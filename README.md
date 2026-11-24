@@ -11,6 +11,11 @@ agents only recommend; an instructor approves.**
 
 Capstone project for the **SDA × WeCloudData Agentic AI Engineering Program**.
 
+> **About this fork:** C-sync is a four-person team capstone; the original repository is
+> [DHM22/C-Sync](https://github.com/DHM22/C-Sync). **My contribution (Ruyuf Almajnooni):**
+> data ingestion, the hybrid RAG curriculum retrieval (ChromaDB, LangChain) and the
+> curriculum agent. Other components are teammates' work (see [Team](#team)).
+
 🧭 [Architecture diagram](03_assets/diagrams/architecture.svg) ·
 🖼️ [Screenshots](03_assets/screenshots/)
 
